@@ -1,0 +1,6 @@
+{
+  "name": "AI Business Intelligence & Strategy Hub",
+  "description": "An AI-powered dashboard for business planning, strategy consulting, financial forecasting, and interactive automated document drafting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
