@@ -6,7 +6,7 @@
 
 This contains everything you need to run your app locally.
 
-View your app in AI Studio: https://ai.studio/apps/84cd06b2-522e-4cd0-b8fa-5d0bd7d8ee2b
+View your app in AI Studio: https://ai-powered-business-management-system.onrender.com/?utm_source=chatgpt.com
 
 ## Run Locally
 
